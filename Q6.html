@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>chapter 9 - 11</h1>
+    <h3>Question 5</h3>
+    <script>
+        //taking three subjets name
+        let sub1=prompt("Enter first subject name :");
+        let sub2=prompt("Enter second subject name :");
+        let sub3=prompt("Enter third subject name :");
+        
+        //storing subjects name in variables
+        let subject1=sub1 ;
+        let subject2=sub2 ;
+        let subject3=sub3 ;
+
+        //print the subject name in console
+        console.log("subject name "+subject1);
+        console.log("subject name "+subject2);
+        console.log("subject name "+subject3);
+
+        let totalMarks = 100;
+
+        let totatnumber=alert('Total marks are :' + totalMarks + ' for each subject');
+
+        //taking three subjets marks
+        let subNum1=prompt("Enter first subject numbers :");
+        let subNum2=prompt("Enter second subject numbers :");
+        let subNum3=prompt("Enter third subject numbers :");
+        
+        //storing subjects numbers in variables
+        let subjectNum1=parseInt(subNum1) ;
+        let subjectNum2=parseInt(subNum2) ;
+        let subjectNum3=parseInt(subNum3) ;
+
+        //print the subject numbers in console
+        console.log("Subject number"+subjectNum1);
+        console.log("Subject number"+subjectNum2);
+        console.log("Subject number"+subjectNum3);
+
+        //now calculate total marks and percentage
+
+        //totalmarks
+        let resultTotalMarks = totalMarks + totalMarks + totalMarks ;
+        console.log("total marks"+resultTotalMarks);
+        //total obtained marks
+        let obtained = subjectNum1 + subjectNum2 + subjectNum3 ;
+        let obtMarks=obtained ;
+        console.log("Total obtained number"+obtMarks);
+        //percentage per subject
+        let percentageOfOneSubject1 = ( subjectNum1 / totalMarks ) * 100 ;
+        let percentageOfOneSubject2 = ( subjectNum2 / totalMarks ) * 100 ;
+        let percentageOfOneSubject3 = ( subjectNum3 / totalMarks ) * 100 ;
+        //print the percentage in console
+        console.log("Percentage"+percentageOfOneSubject1);
+        console.log("Percentage"+percentageOfOneSubject2);
+        console.log("Percentage"+percentageOfOneSubject3);
+        //percentage including all subjects
+        let percentage = (obtMarks / resultTotalMarks) * 100 ;
+        console.log("Total Percentage"+percentage);
+
+        // Display result in browser using HTML table
+        document.write("<table border='1' cellpadding='10'>");
+        document.write("<tr><th>Subject</th><th>Total Marks</th><th>Obtained Marks</th><th>Percentage</th></tr>");
+        document.write(`<tr><td>${subject1}</td><td>${totalMarks}</td><td>${subjectNum1}</td><td>${percentageOfOneSubject1.toFixed(2)}%</td></tr>`);
+        document.write(`<tr><td>${subject2}</td><td>${totalMarks}</td><td>${subjectNum2}</td><td>${percentageOfOneSubject2.toFixed(2)}%</td></tr>`);
+        document.write(`<tr><td>${subject3}</td><td>${totalMarks}</td><td>${subjectNum3}</td><td>${percentageOfOneSubject3.toFixed(2)}%</td></tr>`);
+        document.write(`<tr><th>Total</th><th>${resultTotalMarks}</th><th>${obtMarks}</th><th>${percentage.toFixed(2)}%</th></tr>`);
+        document.write("</table>","<br>","<br>");
+
+        if(percentage >= 80){
+            alert("Your Grade is A-One. \n Excellent Performance ");
+            document.write("Your Grade is A-One. \n Excellent Performance ");
+            console.log("Your Grade is A-One. \n Excellent Performance");
+        }
+        else if(percentage >= 70){
+            alert("Your Grade is A. \n Good Performance ");
+            document.write("Your Grade is A. \n Good Performance ");
+            console.log("Your Grade is A. \n Good Performance ");
+        }
+        else if(percentage >= 60){
+            alert("Your Grade is B. \n You need to improve ");
+            document.write("Your Grade is B. \n You need to improve ");
+            console.log("Your Grade is B. \n You need to improve ");
+        }
+        else if(percentage < 60){
+            alert("Your Grade is C. \n Sorry you are fail ");
+            document.write("Your Grade is C. \n Sorry you are fail ");
+            console.log("Your Grade is C. \n Sorry you are fail ");
+        }
+        else{
+            alert("Something went wrong");
+            document.write("Something went wrong");
+            console.log("Something went wrong");
+        }
+        </script>
+</body>
+</html>
